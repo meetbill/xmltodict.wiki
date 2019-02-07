@@ -20,3 +20,8 @@ SAX 是一种基于事件驱动的 API。
 >   * 1、对大型文件进行处理；
 >   * 2、只需要文件的部分内容，或者只需从文件中得到特定信息。
 >   * 3、想建立自己的对象模型的时候。
+
+SAX解析XML速度快、占用内存小。我们只需要关注三个事件：start_element、end_element、char_data。如：当SAX在解析一个节点时<li><a href="/python">Python</a></li> 会产生三个事件： 
+> * 1 start_element事件，分别读取<li>、<a href="/python"> 
+> * 2 end_element事件，分别读取</a>、</li> 
+> * 3 char_data事件、读取Python
